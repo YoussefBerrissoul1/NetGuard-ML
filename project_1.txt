@@ -1,0 +1,95 @@
+PROJET 1 :  
+Détection d’intrusions réseau (classification) 
+1. Objectif du projet 
+Concevoir un modèle simple de détection d’intrusions réseau capable de distinguer un trafic 
+normal d’un trafic malveillant, puis analyser les erreurs de détection. 
+2. Données utilisées 
+• 
+Données de trafic réseau (features déjà extraites) 
+• 
+Exemples de variables : 
+o durée de connexion 
+o nombre de paquets 
+o ports 
+o protocole 
+o flags TCP 
+ Les données sont labellisées (normal / attaque). 
+3. Problématique cybersécurité 
+• 
+Comment détecter une attaque sans bloquer le trafic légitime ? 
+• 
+Quel est l’impact des faux positifs dans un SOC ? 
+• 
+Peut-on faire confiance aveuglément à un score IA ? 
+4. Méthodes IA attendues 
+• 
+Modèles possibles : 
+o Logistic Regression 
+o Random Forest 
+o SVM 
+• 
+Évaluation : 
+o matrice de confusion 
+o précision / rappel 
+o analyse FP / FN 
+5. Livrables spécifiques 
+• 
+justification du choix du modèle 
+• 
+interprétation des erreurs 
+• 
+lien avec un IDS réel 
+ 
+ 
+6. Dataset principal 
+NSL-KDD 
+• 
+Source officielle : 
+https://www.unb.ca/cic/datasets/nsl.html 
+• 
+Type : trafic réseau labellisé 
+• 
+Labels : normal / attaque (DoS, Probe, R2L, U2R) 
+7. Objectif de l’analyse des données 
+Comprendre la structure du trafic réseau et son lien avec les attaques avant toute 
+modélisation. 
+8. Analyse attendue (obligatoire) 
+Compréhension globale : 
+• 
+nombre total d’échantillons 
+• 
+nombre de features 
+• 
+type de features : 
+o numériques 
+o catégorielles 
+• 
+types d’attaques présentes 
+Distribution des classes : 
+• 
+proportion trafic normal / attaques 
+• 
+déséquilibre éventuel 
+• 
+impact attendu sur le modèle 
+Analyse des features : 
+• 
+features les plus discriminantes (intuition cyber) 
+• 
+features redondantes ou peu informatives 
+• 
+lien feature ↔ comportement réseau 
+Problèmes identifiés : 
+• 
+déséquilibre des classes 
+• 
+corrélation forte entre variables 
+• 
+risque de sur-apprentissage 
+9. Questions à traiter dans le rapport 
+• 
+Quelles attaques sont les plus difficiles à détecter ? 
+• 
+Pourquoi certains faux positifs sont inévitables ? 
+• 
+Quelles features posent problème dans un SOC réel ? 

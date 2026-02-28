@@ -1,0 +1,27 @@
+Model: Logistic Regression
+Accuracy: 0.9732
+Precision: 0.9773
+Recall: 0.9649
+F1-Score: 0.9710
+Confusion Matrix:
+[[19808   395]
+ [  617 16972]]
+------------------------------
+Model: Random Forest
+Accuracy: 0.9989
+Precision: 0.9993
+Recall: 0.9983
+F1-Score: 0.9988
+Confusion Matrix:
+[[20191    12]
+ [   30 17559]]
+------------------------------
+Model: SVM (Linear)
+Accuracy: 0.9736
+Precision: 0.9785
+Recall: 0.9645
+F1-Score: 0.9715
+Confusion Matrix:
+[[19830   373]
+ [  624 16965]]
+------------------------------
