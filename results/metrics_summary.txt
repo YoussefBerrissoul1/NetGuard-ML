@@ -1,27 +1,30 @@
+Train: KDDTrain+ (80%, stratified, seed 42, n=100778)
+Test: KDDTest+ (n=22544), positive class: attack (anomaly)
+Confusion matrices: actual rows, predicted columns, order [normal, attack]
+------------------------------
 Model: Logistic Regression
-Accuracy: 0.9732
-Precision: 0.9773
-Recall: 0.9649
-F1-Score: 0.9710
+Accuracy: 0.746584
+Precision: 0.923709
+Recall: 0.604769
+F1-Score: 0.730963
 Confusion Matrix:
-[[19808   395]
- [  617 16972]]
+[[9070  641]
+ [5072 7761]]
 ------------------------------
 Model: Random Forest
-Accuracy: 0.9989
-Precision: 0.9993
-Recall: 0.9983
-F1-Score: 0.9988
+Accuracy: 0.773598
+Precision: 0.967914
+Recall: 0.622925
+F1-Score: 0.758013
 Confusion Matrix:
-[[20191    12]
- [   30 17559]]
+[[9446  265]
+ [4839 7994]]
 ------------------------------
-Model: SVM (Linear)
-Accuracy: 0.9736
-Precision: 0.9785
-Recall: 0.9645
-F1-Score: 0.9715
+Model: LinearSVC
+Accuracy: 0.744278
+Precision: 0.922323
+Recall: 0.601418
+F1-Score: 0.728079
 Confusion Matrix:
-[[19830   373]
- [  624 16965]]
-------------------------------
+[[9061  650]
+ [5115 7718]]
