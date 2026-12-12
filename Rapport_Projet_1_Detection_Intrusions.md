@@ -12,7 +12,7 @@ L'objectif de ce projet est de concevoir un modèle de Machine Learning simple c
 
 ### Compréhension Globale
 
-Le dataset **NSL-KDD** possède la structure suivante (analysée numériquement dans notre script `nsl_kdd_analysis.py`) :
+Le dataset **NSL-KDD** possède la structure suivante (décrite pour les données CSV fournies) :
 
 - **Nombre total d'échantillons** : ~125 973 lignes (pour le set d'entraînement KDDTrain+).
 - **Nombre de features** : 41 features descriptives (hors label et difficulté d'attaque).
@@ -36,10 +36,10 @@ Le dataset **NSL-KDD** possède la structure suivante (analysée numériquement 
 
 ## 3. Implémentation : Modélisation et IA (Livrables IA)
 
-Les scripts Python exécutent les modèles suivants sur 30% des données séparées aléatoirement pour le test de notre phase:
+Le script et les notebooks entraînent les trois modèles sur 80 % de KDDTrain+ et réservent les 20 % restants à la validation. Le test porte sur les 22 544 connexions de KDDTest+.
 
 1. **Régression Logistique (Logistic Regression)** : Utilisé comme *baseline* (modèle de référence). Rapide et très interprétable, mais peinant à gérer les relations non-linéaires complexes des features du réseau.
-2. **Forêt Aléatoire (Random Forest) (Notre choix recommandé)** : Ce modèle excelle sur les données tabulaires de sécurité réseau. Il utilise des arbres de décision, ne nécessite pas de normalisation parfaite et propose globalement une vision de l'importance des variables. Son Recall est généralement exceptionnel.
+2. **Forêt Aléatoire (Random Forest) (Notre choix recommandé)** : Ce modèle excelle sur les données tabulaires de sécurité réseau. Il utilise des arbres de décision, ne nécessite pas de normalisation parfaite et propose globalement une vision de l'importance des variables. Sur KDDTest+, son rappel atteint 62,29 % et sa précision 96,79 %.
 3. **SVM Linéaire (Support Vector Machine)** : L'objectif d'un SVM est de trouver la marge maximale entre le trafic légitime et malveillant. Malheureusement, sur un tel volume de données corrélées, le SVM a grandement du mal à converger en temps réel, ou peine face à un Random Forest.
 
 Les "Résultats" techniques : Les matrices de confusion ont été générées dans le dossier `results`.
